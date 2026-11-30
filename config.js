@@ -27,7 +27,7 @@ const SHEET_NAME       = 'RWP Tree Project';
 
 // — Your Apps Script Web App —
 // The "/exec" URL you got after deploying the Apps Script.
-const APPS_SCRIPT_URL  = 'https://script.google.com/macros/s/AKfycbzu-imVyF4h9oVpFs2iHLKhtgkrQdWXpYEu3NVYxrjJy43zcy7XKZ6S7lSN0BXdkirAXw/exec';
+const APPS_SCRIPT_URL  = 'https://script.google.com/macros/s/AKfycbyOpWGV4RjsdHORVxp6Oc4_9SBUXU2jTLNWbE-LKDUlra0cLHpcgqWrFmYJtaVaUVWT/exec';
 
 // — Your GitHub repository —
 // "owner/repo" — used to fetch uploaded photos.
