@@ -1,7 +1,7 @@
 {
-  "name": "Park Tree Map",
-  "short_name": "Park Trees",
-  "description": "A tree map for our park.",
+  "name": "RWP Tree Map",
+  "short_name": "RWP Trees",
+  "description": "A Brendon and Nicholas Application",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
