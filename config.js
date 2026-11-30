@@ -23,7 +23,7 @@ const WEBSITE_URL      = 'https://rwparkbuffalo.org/';
 // — Your Google Sheet —
 // The long ID between /d/ and /edit in the spreadsheet URL.
 const SHEET_ID         = '1ZoMLwRMMYDKmJrskfXnvye4lsJtxfI7LYtDMiTEi80s';
-const SHEET_NAME       = 'Trees';
+const SHEET_NAME       = 'RWP Tree Project';
 
 // — Your Apps Script Web App —
 // The "/exec" URL you got after deploying the Apps Script.
