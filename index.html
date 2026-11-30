@@ -3274,7 +3274,7 @@
 
   async function loadParkRegistry() {
     try {
-      const resp = await fetch('https://raw.githubusercontent.com/fjordaan/park-treemap/main/registry.json');
+      const resp = await fetch('registry.json');
       if (!resp.ok) return;
       const parks = await resp.json();
       buildParkMarkers(parks);
