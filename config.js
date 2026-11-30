@@ -10,34 +10,34 @@
 // — Your park —
 // PARK_NAME is just the park's name (e.g. 'Lillie Park'). The app appends
 // " tree map" where it needs the full title.
-const PARK_NAME        = 'My Park';
-const PARK_DESCRIPTION = 'A short sentence about your park and your group — shown in the Info panel.';
+const PARK_NAME        = 'Ralph Wilson Park';
+const PARK_DESCRIPTION = 'All trees at RWP and any issues that are of concern to Elbers';
 // Optional. Leave as '' to hide the email contact from the Info panel
 // and the feedback "Send email instead" link.
 const CONTACT_EMAIL    = '';
 
 // Optional. Your park or Friends-group website. Shown as a link in the
 // Info panel. Leave as '' to hide.
-const WEBSITE_URL      = '';
+const WEBSITE_URL      = 'https://rwparkbuffalo.org/';
 
 // — Your Google Sheet —
 // The long ID between /d/ and /edit in the spreadsheet URL.
-const SHEET_ID         = 'PASTE_YOUR_SHEET_ID_HERE';
+const SHEET_ID         = '1ZoMLwRMMYDKmJrskfXnvye4lsJtxfI7LYtDMiTEi80s';
 const SHEET_NAME       = 'Trees';
 
 // — Your Apps Script Web App —
 // The "/exec" URL you got after deploying the Apps Script.
-const APPS_SCRIPT_URL  = 'PASTE_YOUR_APPS_SCRIPT_URL_HERE';
+const APPS_SCRIPT_URL  = 'https://script.google.com/macros/s/AKfycbxBYZvf1_-9ouXMC58vIP-LoMeseRVCxxSD4tjg0rnsx2OGMddECKggF08oveORChW04w/exec';
 
 // — Your GitHub repository —
 // "owner/repo" — used to fetch uploaded photos.
-const GITHUB_REPO      = 'owner/repo';
+const GITHUB_REPO      = 'npanu1990/RWP_Trees';
 const GITHUB_BRANCH    = 'main';
 
 // — Fallback map view —
 // Only used until your sheet has at least one tree. Once it does, the map
 // auto-fits to your trees and these values are ignored.
-const MAP_CENTER       = [51.5074, -0.1278]; // [latitude, longitude]
+const MAP_CENTER       = [42.89319800238837, -78.89480120584827]; // [latitude, longitude]
 const MAP_ZOOM         = 17;
 
 // — Trusted contributors —
