@@ -2153,22 +2153,12 @@
     );
   }
 
-  function triangleIcon(fill) {
-    return svgTag(
-      `<polygon points="12,2 22,21 2,21" fill="${fill}" stroke="white" stroke-width="2" stroke-linejoin="round"/>`
-    );
-  }
-
   function makeIcon(tree, colour) {
-    const tagKeys  = parseTags(tree['Tags']).map(tagKey);
-    const condKey  = tagKey(tree['Condition']);
-    const catKey   = tagKey(tree['Category'] || '');
-    const nameKey  = tagKey(tree['Common name'] || '');
+    const tagKeys = parseTags(tree['Tags']).map(tagKey);
+    const condKey = tagKey(tree['Condition']);
 
     let svg, anchorY = 12;
-    if (catKey.includes('concrete') || tagKeys.includes('concrete') || nameKey.includes('concrete')) {
-      svg = triangleIcon('#607d8b');
-    } else if (condKey === 'dead') {
+    if (condKey === 'dead') {
       svg = squareIcon('#888888');
     } else if (tagKeys.includes('tbc')) {
       svg = questionIcon();
@@ -2183,7 +2173,7 @@
     return L.divIcon({
       html: svg,
       className: '',           // suppress Leaflet's default white box
-      iconSize:,
+      iconSize: [24, 24],
       iconAnchor: [12, anchorY],
       popupAnchor: [0, -anchorY]
     });
