@@ -22,12 +22,12 @@ const WEBSITE_URL      = 'https://rwparkbuffalo.org/';
 
 // — Your Google Sheet —
 // The long ID between /d/ and /edit in the spreadsheet URL.
-const SHEET_ID         = '1ZoMLwRMMYDKmJrskfXnvye4lsJtxfI7LYtDMiTEi80s';
+const SHEET_ID         = '1_6cz7VKvQ9gV6MrI56Bn0iwDWTB5NgYdK3DkAXz65S_LPToLaDOl2ZBd';
 const SHEET_NAME       = 'RWP Tree Project';
 
 // — Your Apps Script Web App —
 // The "/exec" URL you got after deploying the Apps Script.
-const APPS_SCRIPT_URL  = 'https://script.google.com/macros/s/AKfycbyOpWGV4RjsdHORVxp6Oc4_9SBUXU2jTLNWbE-LKDUlra0cLHpcgqWrFmYJtaVaUVWT/exec';
+const APPS_SCRIPT_URL  = 'https://script.google.com/macros/s/AKfycbzxPpPC7W5Yl3SMybr_OKw23fA2nyEGjQuXzg-vzRQ7dH_qJE9FRajDH49rNSBG13Cf-Q/exec';
 
 // — Your GitHub repository —
 // "owner/repo" — used to fetch uploaded photos.
