@@ -46,4 +46,4 @@ const MAP_ZOOM         = 17;
 // so random visitors can't add trees or upload photos. Set to false if you
 // instead want the map fully open (anyone with the URL can add trees).
 // See docs/12-trusted-contributors.md.
-const ENABLE_CONTRIBUTOR_GATE = false;
+const ENABLE_CONTRIBUTOR_GATE = true;
