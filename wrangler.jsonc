@@ -2,6 +2,9 @@
   "name": "rwp-trees",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
+  "vars": {
+    "SITE_PASSWORD": "Elbers19"
+  },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
